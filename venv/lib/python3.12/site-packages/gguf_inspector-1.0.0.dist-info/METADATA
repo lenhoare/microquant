@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: gguf-inspector
+Version: 1.0.0
+Summary: Fine-grained GGUF quantization and inference config generator
+Requires-Python: >=3.10
+Requires-Dist: gguf>=0.10.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: pydantic>=2.0
+Requires-Dist: rich>=13.0
+Requires-Dist: typer>=0.12

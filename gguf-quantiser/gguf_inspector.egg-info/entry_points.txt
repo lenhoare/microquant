@@ -1,0 +1,2 @@
+[console_scripts]
+gguf-inspect = gguf_inspector.cli:app
